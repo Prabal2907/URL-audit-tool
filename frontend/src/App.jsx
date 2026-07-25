@@ -12,8 +12,8 @@ export default function App() {
     setError("");
     setReport(null);
 
-    try {
-      const response = await fetch("http://localhost:5000/api/audit", {
+    try {// Change in this line
+      const response = await fetch('https://url-audit-tool.onrender.com/api/audit', {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ url }),
